@@ -5,7 +5,7 @@ export const Story = () => {
     <section className="pt-16 " id="about">
     <div className="container px-6 py-12 md:flex items-center rounded-lg  justify-evenly gap-10">
     <div className="md:w-1/3">
-      <img src="src\assets\home1.jpg" alt="About" className="rounded-2xl shadow-lg" />
+      <img src="/assets/home1.jpg" alt="About" className="rounded-2xl shadow-lg" />
     </div>
     <div className="md:w-1/2 mt-6 md:mt-0">
       <h2 className="text-3xl font-bold text-orange-600 mb-4">Our Story</h2>

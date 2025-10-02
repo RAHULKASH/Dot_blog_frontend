@@ -42,7 +42,7 @@ function handleLogout(){
     <nav className="bg-orange-100 border-gray-200 px-4 lg:px-6 py-2.5 items-center">
         <div className="flex flex-wrap justify-between items-center mx-auto max-w-screen-xl">
             <NavLink to={"/"} className="flex items-center">
-                <img src="src\assets\Icon.png" className="sm:mr-3  mr-1 rounded-full h-12" alt="Flowbite Logo" />
+                <img src="/assets/Icon.png" className="sm:mr-3  mr-1 rounded-full h-12" alt="Flowbite Logo" />
                 <span className="self-center text-xl font-semibold whitespace-nowrap text-red-400">Dot Blogs</span>
             </NavLink>
             <div className="flex items-center lg:order-2">
