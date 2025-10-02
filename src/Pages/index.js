@@ -1,0 +1,12 @@
+export { Home } from "./Home";
+export {AddPost} from "./AddPost";
+export {DashBoard} from "./DashBoard";
+export {Login} from "./Login";
+export {PostDetails} from "./PostDetails";
+export {Profile} from "./Profile";
+export {SignIn} from "./SignIn";
+export {SearchPage} from "./SearchPage";
+export {Categories} from "./Categories";
+export {Popular} from "./Popular";
+export {UserBlogs} from "./UserBlogs";
+export {Liked} from "./Liked";
