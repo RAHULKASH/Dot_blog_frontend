@@ -1,7 +1,7 @@
 // src/api/axios.js
 import axios from "axios";
 
-const api_path=import.meta.env.VITE_API_PATH;;
+const api_path=import.meta.env.VITE_API_PATH;
 
 export const Api = axios.create({
   baseURL: api_path // your backend URL

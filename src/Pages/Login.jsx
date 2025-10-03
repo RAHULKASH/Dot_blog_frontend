@@ -4,6 +4,8 @@ import axios from "axios";
 import { toast } from "react-toastify";
 import { AuthContext } from "./AuthProvider";
 
+const baseUrl = import.meta.env.VITE_API_PATH;
+
 
 
 export const Login = ({ isOpen, onClose }) => {
@@ -26,7 +28,7 @@ const handleSubmit = (e) => {
         email,password
     }
 
-   axios.post("/api/users/login", body ,{
+   axios.post(`${baseUrl}/api/users/login`, body ,{
    withCredentials: true,
    headers: {
     "Content-Type": "application/json"

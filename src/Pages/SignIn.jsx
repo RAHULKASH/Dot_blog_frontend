@@ -8,6 +8,8 @@ import { AuthContext } from './AuthProvider';
 const cloudName = import.meta.env.VITE_CLOUDINARY_CLOUD_NAME;
 const uploadPreset = import.meta.env.VITE_CLOUDINARY_UPLOAD_PRESET;
 
+const baseUrl = import.meta.env.VITE_API_PATH;
+
 
 
 export function SignIn() {
@@ -55,7 +57,7 @@ const body={
         username,email,password,bio,profileImageUrl:imageUrl
 }
 
-   axios.post("api/users/register", body)
+   axios.post(`${baseUrl}api/users/register`, body)
    .then((response) => {
       if(response.status===200){
        toast.success("Your Account is created");
