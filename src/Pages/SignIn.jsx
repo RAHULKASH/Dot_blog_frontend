@@ -56,8 +56,8 @@ const saveUser = async (imageUrl) => {
 const body={
         username,email,password,bio,profileImageUrl:imageUrl
 }
-
-   axios.post(`${baseUrl}api/users/register`, body)
+ console.log(body);
+   axios.post(`${baseUrl}/api/users/register`, body)
    .then((response) => {
       if(response.status===200){
        toast.success("Your Account is created");

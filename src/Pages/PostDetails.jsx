@@ -225,8 +225,8 @@ export function PostDetails() {
            {blogData ? new Date(blogData.createdAt).toLocaleDateString() : ""}
         </p>
 
-        <div className="prose max-w-none mb-6">
-          <p>{blogData?blogData.content:""}</p>
+        <div className=" prose max-w-none mb-6">
+          <p className="whitespace-pre-line text-justify">{blogData?blogData.content:""}</p>
         </div>
 
         {/* Blog Stats + Actions */}
